@@ -1,8 +1,8 @@
 # BRIX Sound Check
 
-Free tool for DaVinci Resolve Studio on Mac. It shows which sound channels you can use, clip by clip, before you sync, make proxies and edit.
+Free tool for DaVinci Resolve Studio on Mac. It shows which sound channels you can use, clip by clip, before you sync, make proxies and edit. It works for voices and for all other sound.
 
-**[Download BRIX Sound Check 0.2 for Mac](https://github.com/SirBrixian/brix-sound-check-download/releases/download/v0.2/BRIX_Sound_Check_v0.2_MAC.dmg)**
+**[Download BRIX Sound Check 0.3 for Mac](https://github.com/SirBrixian/brix-sound-check-download/releases/download/v0.3/BRIX_Sound_Check_v0.3_MAC.dmg)**
 
 More about it, with pictures and a film: [brixvisual.dk/workflow/brix-sound-check](https://brixvisual.dk/workflow/brix-sound-check)
 
@@ -14,13 +14,15 @@ Mark clips in the Media Pool, or open a bin, and start the tool. Every channel g
 |---|---|
 | Voice | Someone is talking, and the level is fine |
 | Empty | Nothing you can use |
-| Only noise | There is sound, but no voice was found |
-| Too low | A voice, but very low |
-| Too loud | A voice that hits the top. In 32-bit float you can turn it down. In 16-bit and 24-bit the tops are gone |
+| Sound | The level is fine, but no voice was found. Good for nature, streets and machines |
+| Too low | A voice or other sound, but very low |
+| Too loud | The sound hits the top. In 32-bit float you can turn it down. In 16-bit and 24-bit the tops are gone |
 | Timecode | The channel holds timecode |
-| Dead | You said this channel is Mic 1, but there is no voice on it |
+| Dead | You said this channel is Mic 1, but it is empty while another channel has a voice |
 
-No channel is called Dead until you have chosen your mics under Mic setup. The choice is remembered for each camera. Mic 2 may be empty.
+No channel is called Dead until you have chosen your mics under Mic setup. The choice is remembered for each camera and for sound recorders. Mic 2 may be empty.
+
+The window only shows the channels your clips have, up to 16.
 
 It only reads. It changes nothing in your project or your files.
 
@@ -37,6 +39,8 @@ It cannot read compressed sound such as AAC and MP3. Many phones record AAC. Tho
 
 ## Good to know
 
+- More than 4 channels is only tested with files made for the test, up to 12 channels. No real recorder files with more than 4 channels were at hand.
+- Hiss from a wireless receiver can sound like wind or water, so it may be shown as Sound.
 - An FX5 interview with a wireless mic recorded in 32-bit float is not tested yet.
 - It listens to short pieces spread over the clip, not to all of it. A short dropout can be missed.
 - It can be wrong about what is a voice. Always listen before you delete anything.
