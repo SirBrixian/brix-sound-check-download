@@ -1,0 +1,54 @@
+# BRIX Sound Check
+
+Free tool for DaVinci Resolve Studio on Mac. It shows which sound channels you can use, clip by clip, before you sync, make proxies and edit.
+
+**[Download BRIX Sound Check 0.2 for Mac](https://github.com/SirBrixian/brix-sound-check-download/releases/download/v0.2/BRIX_Sound_Check_v0.2_MAC.dmg)**
+
+More about it, with pictures and a film: [brixvisual.dk/workflow/brix-sound-check](https://brixvisual.dk/workflow/brix-sound-check)
+
+## What it does
+
+Mark clips in the Media Pool, or open a bin, and start the tool. Every channel gets one word, and every clip gets one line of advice, for example "Use Ch 3. All clear."
+
+| Word | Meaning |
+|---|---|
+| Voice | Someone is talking, and the level is fine |
+| Empty | Nothing you can use |
+| Only noise | There is sound, but no voice was found |
+| Too low | A voice, but very low |
+| Too loud | A voice that hits the top. In 32-bit float you can turn it down. In 16-bit and 24-bit the tops are gone |
+| Timecode | The channel holds timecode |
+| Dead | You said this channel is Mic 1, but there is no voice on it |
+
+No channel is called Dead until you have chosen your mics under Mic setup. The choice is remembered for each camera. Mic 2 may be empty.
+
+It only reads. It changes nothing in your project or your files.
+
+## What you need
+
+- A Mac with macOS 15 or newer
+- DaVinci Resolve Studio 21.1.2 or newer. Only tested in 21.2.2, on macOS 15.1. The free version is not supported
+
+## What it can read
+
+PCM sound in MXF, MP4, MOV and WAV, in 16-bit, 24-bit and 32-bit float.
+
+It cannot read compressed sound such as AAC and MP3. Many phones record AAC. Those clips show "Can't read".
+
+## Good to know
+
+- An FX5 interview with a wireless mic recorded in 32-bit float is not tested yet.
+- It listens to short pieces spread over the clip, not to all of it. A short dropout can be missed.
+- It can be wrong about what is a voice. Always listen before you delete anything.
+
+## Install
+
+1. Open the dmg and double-click Install BRIX Sound Check. Resolve can stay open.
+2. If your Mac blocks it, click Done. Then open System Settings, Privacy & Security, scroll down and click Open Anyway. Your Mac may ask for your password. This happens because the tool is not notarized by Apple.
+3. In Resolve, choose Workspace, Scripts, BRIX Sound Check. If it is not there, quit Resolve and open it again.
+
+To uninstall, open the dmg and double-click Uninstall BRIX Sound Check.
+
+---
+
+This repository only holds the download. Made by [Brix Visual Studio](https://brixvisual.dk). Not affiliated with or endorsed by Blackmagic Design or Sony.
