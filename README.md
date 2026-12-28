@@ -2,7 +2,9 @@
 
 Free tool for DaVinci Resolve Studio on Mac. It shows which sound channels you can use, clip by clip, before you sync, make proxies and edit. It works for voices and for all other sound.
 
-**[Download BRIX Sound Check 0.3 for Mac](https://github.com/SirBrixian/brix-sound-check-download/releases/download/v0.3/BRIX_Sound_Check_v0.3_MAC.dmg)**
+**[Download BRIX Sound Check 0.4 for Mac](https://github.com/SirBrixian/brix-sound-check-download/releases/download/v0.4/BRIX_Sound_Check_v0.4_MAC.dmg)**
+
+**New in 0.4: it finds stereo.** Stereo is often recorded on two mono tracks. BRIX Sound Check now tells you when two tracks belong together.
 
 More about it, with pictures and a film: [brixvisual.dk/workflow/brix-sound-check](https://brixvisual.dk/workflow/brix-sound-check)
 
@@ -24,6 +26,15 @@ No channel is called Dead until you have chosen your mics under Mic setup. The c
 
 The window only shows the channels your clips have, up to 16.
 
+## Stereo on two mono tracks
+
+| Advice | Meaning |
+|---|---|
+| Use Ch 1 + 2. Stereo, keep them together. | The two tracks are one stereo recording |
+| Use Ch 1. All clear. Ch 2 has the same sound. | The same sound twice. You only need one of them |
+
+It compares neighbouring tracks by listening. It does not use track names. When it is in doubt, it says nothing about stereo.
+
 It only reads. It changes nothing in your project or your files.
 
 ## What you need
@@ -39,6 +50,9 @@ It cannot read compressed sound such as AAC and MP3. Many phones record AAC. Tho
 
 ## Good to know
 
+- Two mics on the same person can look like stereo, unless you choose them as Mic 1 and Mic 2.
+- Mics placed far apart and raw M/S are often not found as stereo.
+- Stereo is tested on real clips from cameras with built-in stereo mics. Stereo from two separate mics is only tested with sound made for the test.
 - More than 4 channels is only tested with files made for the test, up to 12 channels. No real recorder files with more than 4 channels were at hand.
 - Hiss from a wireless receiver can sound like wind or water, so it may be shown as Sound.
 - An FX5 interview with a wireless mic recorded in 32-bit float is not tested yet.
